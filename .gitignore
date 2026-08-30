@@ -1,0 +1,23 @@
+# Built-in Gradle / Android Studio ignore list
+.gradle
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild
+.cxx
+
+# User-specific configuration
+*.user
+*.ipr
+*.iws
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services Keys
+google-services.json
